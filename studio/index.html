@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌸 Kru Kae Supansa Studio — Craft Prompts for Flow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Falling Sakura Pixel Petals -->
+  <div id="petal-container" aria-hidden="true"></div>
+
+  <div class="mc-window">
+    <!-- Top Header Bar -->
+    <header class="mc-header">
+      <div class="header-left">
+        <div class="avatar-frame">
+          <img id="header-avatar" src="../Master_Face_Headshot.jpg" alt="Character" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="avatar-fallback" style="display:none;">👩‍🏫</div>
+        </div>
+        <div>
+          <h1 id="header-title" class="pixel-title">🌸 KRU KAE SUPANSA STUDIO</h1>
+          <p id="header-subtitle" class="subtitle">ครูเก๋ สุพรรณษา • ครูสาวต่างจังหวัด สวยใส ขี้เล่น สุภาพ (250+ ตัวเลือก)</p>
+        </div>
+      </div>
+
+      <!-- Character Switcher -->
+      <div class="char-switcher" id="char-switcher">
+        <button class="char-btn active" data-char="kate">
+          <img src="../Master_Face_Headshot.jpg" alt="Kru Kae">
+          <span>👩‍🏫 ครูเก๋ สุพรรณษา</span>
+        </button>
+        <button class="char-btn" data-char="mali">
+          <img src="../Master_Face_Headshot_Mali.jpg" alt="Mali">
+          <span>🌱 น้องมะลิ</span>
+        </button>
+      </div>
+
+      <div class="header-actions" style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button id="btn-realism-mode" class="mc-btn mc-btn-real active" title="เปิดโหมดภาพถ่ายจริง (Anti-AI Look เนียนจนดูไม่ออก)">
+          📸 ULTRA-REAL: ON
+        </button>
+        <button id="btn-raw-mode" class="mc-btn mc-btn-raw" title="โหมดหน้าสด ไม่แต่งหน้า ภาพไม่ชัด/เรียลๆ ไม่จัดแสง">
+          🍃 RAW / หน้าสด: OFF
+        </button>
+        <button id="btn-sexy-mode" class="mc-btn mc-btn-sexy" title="เปิดโหมดชุด & สถานที่ Sexy (ซากุระสีดำ)">
+          🖤 SEXY MODE: OFF
+        </button>
+        <button id="btn-ultra-sexy-mode" class="mc-btn mc-btn-ultra-sexy" title="โหมด Ultra Sexy (ชุดใหม่/ท่าทางใหม่ เน้นช่วงอก ผ่าน Google Flow ได้)">
+          🔥 ULTRA SEXY: OFF
+        </button>
+        <button id="btn-random" class="mc-btn mc-btn-gold" title="สุ่มคอมโบทั้งหมดอัตโนมัติ">
+          🎲 สุ่มคอมโบ (Random)
+        </button>
+      </div>
+    </header>
+
+    <!-- Hotbar Quick Presets -->
+    <section class="mc-hotbar-section">
+      <div class="section-label">⚡ HOTBAR สูตรสำเร็จยอดนิยม (กด 1 คลิก):</div>
+      <div id="presets-container" class="hotbar-grid"></div>
+    </section>
+
+    <!-- Main Crafting Layout -->
+    <main class="mc-grid">
+      <!-- Left Panel: Categories & 50+ Options OR UGC Shopee Workspace -->
+      <div class="mc-panel left-panel">
+        <div id="normal-workspace">
+          <!-- Category Tabs -->
+          <div class="category-tabs" id="category-tabs">
+            <button class="cat-tab active" data-cat="outfits">👗 เสื้อผ้า (63)</button>
+            <button class="cat-tab" data-cat="locations">📍 สถานที่ (50)</button>
+            <button class="cat-tab" data-cat="emotions">😊 อารมณ์ (50)</button>
+            <button class="cat-tab" data-cat="poses">🤸‍♀️ ท่าทาง/กีฬา (50)</button>
+            <button class="cat-tab" data-cat="lighting">✨ แสง/บรรยากาศ (50)</button>
+          </div>
+
+          <!-- Search Box inside Category -->
+          <div class="search-bar-wrap">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="search-input" class="mc-input" placeholder="พิมพ์ค้นหาในหมวดนี้... (เช่น ผ้าไทย, ก๋วยเตี๋ยว, วิ่ง, ขยิบตา)">
+            <button id="btn-clear-search" class="mc-btn-mini" title="ล้างคำค้นหา">✖</button>
+          </div>
+
+          <!-- Items Grid (50 items) -->
+          <div id="items-grid" class="items-grid"></div>
+        </div>
+
+        <!-- UGC Shopee Workspace (Shown when UGC Mode is selected) -->
+        <div id="ugc-workspace" style="display: none;">
+          <div class="panel-heading">🛍️ โหมด UGC SHOPEE POV (หาค่าคอมมิชชั่น • ไม่ใช้ API ภายนอก)</div>
+
+          <!-- Shopee Image Downloader -->
+          <div class="ugc-downloader-box">
+            <label class="control-label">🔗 1. วางลิงก์รูปภาพสินค้าจาก Shopee เพื่อดาวน์โหลดเข้าเครื่อง:</label>
+            <div class="ugc-url-row">
+              <input type="text" id="shopee-img-url" class="mc-input" placeholder="https://down-th.img.susercontent.com/file/...">
+              <button id="btn-download-shopee" class="mc-btn mc-btn-primary">📥 โหลดรูป</button>
+            </div>
+            <div id="ugc-preview-wrap" class="ugc-preview-wrap" style="display: none;">
+              <img id="ugc-preview-img" src="" alt="Shopee Product">
+              <div class="ugc-preview-info">
+                <div class="ugc-badge-ok">✅ ดาวน์โหลดรูปสำเร็จ! พร้อมอัปโหลดเข้า Google Flow</div>
+                <div id="ugc-saved-path" class="ugc-saved-path"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- UGC Sub-Categories Tabs -->
+          <div class="category-tabs" id="ugc-tabs" style="margin-top: 12px;">
+            <button class="cat-tab ugc-tab active" data-ucat="products">📦 ประเภทสินค้า (12)</button>
+            <button class="cat-tab ugc-tab" data-ucat="actions">✋ ท่าทางมือ POV (10)</button>
+            <button class="cat-tab ugc-tab" data-ucat="settings">🏠 ฉากหลังบ้านๆ (8)</button>
+            <button class="cat-tab ugc-tab" data-ucat="lighting">💡 แสง/มือถือ (4)</button>
+          </div>
+
+          <!-- UGC Selectable Options Grid -->
+          <div id="ugc-items-grid" class="items-grid" style="max-height: 240px;"></div>
+
+          <!-- Thai Voiceover Script Selector (20-25 words + CTA) -->
+          <div class="ugc-script-box">
+            <label class="control-label">🎙️ บทพูดภาษาไทย (สาววัยใส เสียงหวาน ขี้อ้อน 20-25 คำ + CTA พิกัดใต้คอมเมนต์):</label>
+            <div id="ugc-scripts-pills" class="ugc-scripts-pills"></div>
+            <textarea id="ugc-script-input" class="mc-textarea" rows="3" style="margin-top: 8px; margin-bottom: 4px;"></textarea>
+            <div style="font-size: 0.78rem; color: var(--neon-cyan); text-align: right;" id="ugc-word-count">ความยาว: 0 คำ</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Panel: Crafting Table & Prompt Output -->
+      <div class="mc-panel right-panel">
+        <div class="panel-heading">⚒️ โต๊ะคราฟต์ PROMPT (CRAFTING OUTPUT)</div>
+
+        <!-- Mode Selector -->
+        <div class="control-group">
+          <label class="control-label">1. โหมดเป้าหมาย (Target Mode):</label>
+          <div class="mode-toggle" style="grid-template-columns: repeat(3, 1fr);">
+            <button id="mode-image" class="mc-btn mode-btn active">🖼️ ภาพนิ่ง</button>
+            <button id="mode-video" class="mc-btn mode-btn">🎬 วิดีโอ Flow</button>
+            <button id="mode-ugc" class="mc-btn mode-btn">🛍️ UGC Shopee</button>
+          </div>
+          <button id="btn-lipsync-ready" class="mc-btn mc-btn-lipsync" style="width:100%; margin-top:8px; display:none;" title="ล็อกหน้าตรง ปากไม่ขยับมั่ว ไม่เอามือบังปาก เพื่อนำไปเข้า Google Colab Lip-Sync">
+            👄 LIP-SYNC READY (เข้า Colab ปากตรงเสียง): OFF
+          </button>
+        </div>
+
+        <!-- Framing Selector -->
+        <div class="control-group">
+          <label class="control-label">2. ระยะกล้อง (Camera Framing):</label>
+          <div id="framing-grid" class="framing-grid"></div>
+        </div>
+
+        <!-- Current Selection Summary (Inventory Slots) -->
+        <div class="control-group">
+          <label class="control-label">3. ไอเทมที่เลือกไว้ (Selected Slots):</label>
+          <div class="selected-slots" id="selected-slots"></div>
+        </div>
+
+        <!-- Custom Addition -->
+        <div class="control-group">
+          <label class="control-label">4. พิมพ์คำสั่งเพิ่มเติมเอง (Optional Custom):</label>
+          <input type="text" id="custom-input" class="mc-input" placeholder="เช่น holding a pink umbrella, soft wind...">
+        </div>
+
+        <!-- Live Result Prompt Box -->
+        <div class="control-group output-group">
+          <div class="output-header">
+            <label class="control-label">✨ PROMPT พร้อมใช้งาน (ภาษาอังกฤษ):</label>
+            <span id="char-count" class="char-badge">0 chars</span>
+          </div>
+          <textarea id="prompt-output" class="mc-textarea" readonly rows="6"></textarea>
+          
+          <button id="btn-copy" class="mc-btn mc-btn-primary copy-big-btn">
+            📋 COPY PROMPT (คลิกเดียวพร้อมวาง!)
+          </button>
+        </div>
+
+        <!-- Live Thai Social Caption Box (~10 words) -->
+        <div class="control-group caption-group">
+          <div class="output-header">
+            <label class="control-label">💬 แคปชั่นโพสต์โซเชียล (~10 คำ • น่ารัก มีเสน่ห์):</label>
+            <button id="btn-next-caption" class="mc-btn-mini" title="เปลี่ยนแคปชั่นใหม่">🔄 เปลี่ยน</button>
+          </div>
+          <textarea id="caption-output" class="mc-textarea caption-textarea" rows="2"></textarea>
+          <button id="btn-copy-caption" class="mc-btn mc-btn-caption">
+            💬 COPY CAPTION (ก๊อปปี้แคปชั่นโพสต์!)
+          </button>
+        </div>
+
+        <!-- Prompt History -->
+        <div class="control-group history-group">
+          <label class="control-label">📜 ประวัติที่เพิ่ง Copy ล่าสุด:</label>
+          <div id="history-list" class="history-list">
+            <div class="history-empty">ยังไม่มีประวัติการ Copy...</div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Pixel Toast Notification -->
+  <div id="mc-toast" class="mc-toast">✅ คัดลอก Prompt ลง Clipboard แล้ว!</div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

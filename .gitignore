@@ -1,0 +1,18 @@
+# Ignore heavy local assets & temporary files for clean GitHub/Vercel deploy
+Photos-1-001/
+ugc_products/
+*.mp3
+*.wav
+*.txt
+Master_Face_v*.jpg
+Preview_*.jpg
+Master_Face.jpg
+KruKae_LipSync_Colab.ipynb
+server.py
+Launch_KruKate_Studio.bat
+Kru Kea/
+kru-kae-studio/
+Master_Face_Final_Blend.jpg
+Master_Face_FullBody_Front.jpg
+full-body_standing_or_action_shot_fc5b7ecb_2K.jpg
+Master_Character_Sheet_Kru_Kate.md

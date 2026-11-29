@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/studio/index.html" },
+    { "source": "/style.css", "destination": "/studio/style.css" },
+    { "source": "/data.js", "destination": "/studio/data.js" },
+    { "source": "/app.js", "destination": "/studio/app.js" }
+  ]
+}
