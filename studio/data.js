@@ -169,11 +169,13 @@ const CATEGORIES = {
       { id: "l43", th: "ตลาดสดตอนเช้า (ซื้อของทำบุญตักบาตร)", en: "buying fresh vegetables and alms-giving food at a lively morning Thai wet market" },
       { id: "l44", th: "หน้าบ้านพักครู/รั้วบ้านตอนรดน้ำต้นไม้", en: "watering potted plants in the front yard of her modest Thai teacher house" },
       { id: "l45", th: "ริมถนนหน้าบ้านรอตักบาตรพระตอนเช้า", en: "standing politely on the clean roadside in front of her rural Loei home waiting to offer alms to monks" },
-      { id: "l46", th: "ชานเรือนบ้านไม้ทรงไทย", en: "on the cozy wooden veranda of a traditional Thai house surrounded by potted orchids" },
+      { id: "l46", fav: true, th: "บ้านทรงไทยหลังใหญ่ของพ่อแม่ ในตัวเมือง จ.เลย", en: "on the grand wide wooden veranda and lush garden of her retired parents' large traditional Thai teak mansion house in Mueang Loei town" },
       { id: "l47", th: "ห้องนอนสไตล์อบอุ่นเรียบง่าย", en: "inside a clean, cozy Thai bedroom with soft bedding and warm bedside lamp" },
       { id: "l48", th: "ห้องครัวไทยโมเดิร์น", en: "inside a neat bright home kitchen preparing simple Thai dishes" },
       { id: "l49", th: "โต๊ะทำงานไม้ในบ้านพักครู", en: "sitting at a tidy wooden study desk inside a cozy teacher residence" },
-      { id: "l50", th: "ภายในรถยนต์ส่วนตัวกำลังขับไปทำงาน", en: "sitting inside the driver seat of a clean modern car during morning commute in Thailand" }
+      { id: "l50", fav: true, th: "ในรถ Honda HR-V RS สีขาว (เบาะดำด้ายแดง พวงมาลัยขวา)", en: "sitting inside the right-hand drive driver seat of her white Honda HR-V RS SUV (black leather seats with red stitching, digital screen) driving between Chiang Khan and Mueang Loei" },
+      { id: "l51", fav: true, th: "ข้างรถ Honda HR-V RS สีขาว (เบลอป้ายทะเบียน)", en: "standing beside her sleek white Honda HR-V RS SUV (sporty black front grille, license plate blurred out for privacy) parked cleanly in front of her family's large Thai teak house in Loei" },
+      { id: "l52", fav: true, th: "อำเภอเชียงคาน จ.เลย (โรงเรียน/ริมโขงเชียงคาน)", en: "in scenic Chiang Khan district, Loei province along the peaceful Mekong riverside and charming wooden shophouses" }
     ]
   },
   emotions: {
@@ -345,7 +347,8 @@ const CATEGORIES = {
 
 const QUICK_PRESETS = [
   { name: "🎖️ ชุดข้าราชการสีกากี (ป้ายชื่อครูเก๋)", mode: "image", frame: "medium", outfit: "o7", location: "l1", emotion: "e1", pose: "p1", lighting: "lt1" },
-  { name: "🏔️ สนามโรงเรียน จ.เลย วิวภูเขาหมอก", mode: "image", frame: "medium", outfit: "o1", location: "l1", emotion: "e1", pose: "p24", lighting: "lt12" },
+  { name: "🚗 ขับ HR-V ขาวกลับบ้านทรงไทย จ.เลย", mode: "image", frame: "medium", outfit: "o4", location: "l51", emotion: "e2", pose: "p28", lighting: "lt1" },
+  { name: "🏔️ สนามโรงเรียนเชียงคาน วิวภูเขาหมอก", mode: "image", frame: "medium", outfit: "o1", location: "l1", emotion: "e1", pose: "p24", lighting: "lt12" },
   { name: "🧸 นั่งพื้นสอนเด็กอนุบาล", mode: "image", frame: "candid", outfit: "o4", location: "l3", emotion: "e10", pose: "p4", lighting: "lt10" },
   { name: "🐶 นั่งเล่นกับน้องหมา/แมวข้างทาง", mode: "image", frame: "candid", outfit: "o26", location: "l39", emotion: "e5", pose: "p45", lighting: "lt1" },
   { name: "🙏 ตักบาตร/ทำบุญวัดป่าอีสาน", mode: "image", frame: "medium", outfit: "o6", location: "l26", emotion: "e11", pose: "p7", lighting: "lt1" },
@@ -1372,4 +1375,69 @@ const CAPTION_ENGINE = {
       "#UGCรีวิว #ใช้ดีบอกต่อ"
     ]
   }
+};
+
+
+// International Travel Mode: Japan (#1 Favorite), South Korea, and China
+const TRAVEL_DATA = {
+  outfits: [
+    { id: "to1", fav: true, th: "🇯🇵 กิโมโนลายดอกซากุระสีชมพูพาสเทล (ญี่ปุ่น)", en: "wearing an authentic, elegantly wrapped pastel-pink floral Japanese kimono with a neatly tied obi sash" },
+    { id: "to2", fav: true, th: "🇯🇵 เสื้อโค้ทยาวสีเบจ + ผ้าพันคอไหมพรม (หน้าหนาวญี่ปุ่น)", en: "wearing a chic tailored camel-beige wool trench coat over a white turtleneck sweater, cozy knit scarf, and fitted skirt" },
+    { id: "to3", fav: true, th: "🇯🇵 ยูกาตะลายดอกไม้หน้าร้อน + พัดกระดาษ (ญี่ปุ่น)", en: "wearing a charming light indigo and sakura-patterned summer Japanese yukata holding a traditional folding fan" },
+    { id: "to4", th: "🇯🇵 เสื้อสเวตเตอร์ไหมพรมสีครีม + กระโปรงพลีท + บูท", en: "wearing a stylish cream cable-knit sweater paired with a plaid midi skirt and sleek ankle boots" },
+    { id: "to5", th: "🇯🇵 แจ็กเก็ตขนเป็ดสีขาว (Puffer) + หมวกเบเร่ต์", en: "wearing a cute warm white puffer jacket, knit beanie or beret, and fleece-lined leggings for snowy Japan" },
+    { id: "to6", fav: true, th: "🇰🇷 ชุดฮันบกประยุกต์สีชมพู-ฟ้าพาสเทล (เกาหลี)", en: "wearing a graceful pastel pink and sky-blue traditional Korean Hanbok with delicate floral embroidery" },
+    { id: "to7", th: "🇰🇷 เบลเซอร์โอเวอร์ไซส์สไตล์โซล + กางเกงยีนส์", en: "wearing a trendy Seoul-style charcoal oversized blazer over a fitted white top and high-waisted jeans" },
+    { id: "to8", th: "🇰🇷 คาร์ดิแกนไหมพรมสีชมพูอ่อน + มินิสเกิร์ต", en: "wearing a cute soft-pink Korean knit cardigan with pearl buttons and a neat tailored skirt" },
+    { id: "to9", fav: true, th: "🇨🇳 ชุดจีนโบราณฮั่นฝูสีฟ้า-ขาวพริ้วไหว (จีน)", en: "wearing an ethereal flowing sky-blue and white traditional Chinese Hanfu dress with delicate floral motifs" },
+    { id: "to10", th: "🇨🇳 ชุดกี่เพ้าร่วมสมัยผ้าไหมสีแดงไวน์/ทอง (จีน)", en: "wearing an elegant modern fitted burgundy silk Chinese Qipao (Cheongsam) dress with subtle gold trim" },
+    { id: "to11", th: "✈️ ชุดแอร์พอร์ตลุค (คาร์ดิแกน + กางเกงสบายๆ)", en: "wearing a comfy classy airport travel outfit with a soft beige cardigan, white tee, and wide-leg trousers" },
+    { id: "to12", th: "❄️ เสื้อเฟอร์ขนฟูสีขาวหรูหรา + กางเกงสแล็ค", en: "wearing a glamorous plush white faux-fur winter jacket over a fitted black knit top" }
+  ],
+  locations: [
+    { id: "tl1", fav: true, th: "🇯🇵 ภูเขาไฟฟูจิ & เจดีย์แดงชูเรโตะ (ญี่ปุ่น)", en: "at Chureito Pagoda overlooking iconic snow-capped Mount Fuji and blooming cherry blossoms in Japan" },
+    { id: "tl2", fav: true, th: "🇯🇵 ย่านกิออน / วัดคิโยมิซุ เกียวโต (ญี่ปุ่น)", en: "strolling through historic wooden machiya streets in Gion, Kyoto, Japan" },
+    { id: "tl3", fav: true, th: "🇯🇵 ถนนชิบูย่า / ย่านฮาราจูกุ โตเกียว (ญี่ปุ่น)", en: "in bustling vibrant Tokyo street near Shibuya Crossing with neon signs and Japanese storefronts" },
+    { id: "tl4", fav: true, th: "🇯🇵 อุโมงค์เสาโทริอิสีแดง ศาลเจ้าฟูชิมิอินาริ (ญี่ปุ่น)", en: "walking beneath the famous vermilion torii gates of Fushimi Inari Shrine in Kyoto, Japan" },
+    { id: "tl5", fav: true, th: "🇯🇵 หมู่บ้านมรดกโลกชิราคาวาโกะ หิมะตก (ญี่ปุ่น)", en: "in snowy Shirakawa-go historic thatched-roof village in Gifu, Japan with gentle falling snowflakes" },
+    { id: "tl6", th: "🇯🇵 คาเฟ่มัทฉะบรรยากาศสวนหินเซน (ญี่ปุ่น)", en: "inside a tranquil traditional Japanese matcha teahouse overlooking a serene moss zen garden" },
+    { id: "tl7", th: "🇯🇵 สวนซากุระริมแม่น้ำเมกุโระ โตเกียว (ญี่ปุ่น)", en: "along the pink cherry blossom-lined Meguro River in Tokyo during spring bloom" },
+    { id: "tl8", fav: true, th: "🇰🇷 พระราชวังเคียงบกกุง กรุงโซล (เกาหลี)", en: "on the historic courtyard of Gyeongbokgung Palace in Seoul, South Korea" },
+    { id: "tl9", th: "🇰🇷 หมู่บ้านบุกชอนฮันอก กรุงโซล (เกาหลี)", en: "walking along picturesque sloped alleys of Bukchon Hanok Village in Seoul, South Korea" },
+    { id: "tl10", th: "🇰🇷 ย่านเมียงดง / คาเฟ่ฮงแด โซล (เกาหลี)", en: "at a trendy aesthetic street cafe in Hongdae, Seoul, South Korea" },
+    { id: "tl11", fav: true, th: "🇨🇳 ย่านเดอะบันด์ (The Bund) เซี่ยงไฮ้ (จีน)", en: "along The Bund riverside promenade overlooking the illuminated Pudong skyline in Shanghai, China" },
+    { id: "tl12", th: "🇨🇳 เมืองโบราณลี่เจียง / สวนอวี้หยวน (จีน)", en: "inside a scenic historic Chinese ancient town with red lanterns, arched stone bridges, and willow trees" }
+  ],
+  emotions: [
+    { id: "te1", th: "ตื่นเต้นตาเป็นประกายได้เที่ยวที่โปรด (ญี่ปุ่น!)", en: "beaming with pure travel excitement and sparkling happy eyes" },
+    { id: "te2", th: "ยิ้มหวานละมุนท่ามกลางซากุระ/หิมะ", en: "smiling softly and serenely enjoying the scenic foreign view" },
+    { id: "te3", th: "หัวเราะสดใสแก้มแดงเพราะอากาศหนาว", en: "laughing cheerfully with naturally rosy cold-weather cheeks" },
+    { id: "te4", th: "อมยิ้มขี้เล่นถือของกินข้างทาง", en: "with a cute playful smile while enjoying local street snacks" },
+    { id: "te5", th: "มองวิวอย่างประทับใจสุดๆ", en: "gazing in awe at the breathtaking landmark with joyful warmth" },
+    { id: "te6", th: "ขยิบตาน่ารักส่งความสุขจากต่างแดน", en: "giving a cute cheerful wink sending travel greetings to friends back home" }
+  ],
+  poses: [
+    { id: "tp1", th: "ถือร่มกระดาษญี่ปุ่น / พัดเดินชมเมือง", en: "holding a traditional Japanese paper parasol or folding fan while strolling gracefully" },
+    { id: "tp2", th: "ถือแก้วมัทฉะร้อน / ไอศกรีมซอฟต์ครีม", en: "holding a warm cup of green matcha latte or soft-serve ice cream with both hands" },
+    { id: "tp3", th: "ยื่นมือรับเกล็ดหิมะ / กลีบซากุระที่ร่วงลงมา", en: "reaching one hand gently out to catch falling cherry blossom petals or snowflakes" },
+    { id: "tp4", th: "เดินหันหลังกลับมายิ้ม (Follow Me Travel)", en: "walking ahead and turning back over her shoulder with a joyful smile" },
+    { id: "tp5", th: "ถือกล้องฟิล์ม/มือถือถ่ายรูปวิวสวยๆ", en: "holding a compact camera up playfully capturing scenic travel memories" },
+    { id: "tp6", th: "ซุกมือในกระเป๋าโค้ทท่ามกลางอากาศหนาว", en: "tucking her hands warmly into her wool coat pockets smiling brightly" },
+    { id: "tp7", th: "ช้อปปิ้งถือถุงของฝากน่ารักๆ เต็มมือ", en: "cheerfully carrying cute shopping bags full of souvenirs for family and students" },
+    { id: "tp8", th: "นั่งจิบชาชมวิวริมหน้าต่างเรียวกัง", en: "sitting peacefully by a shoji window inside a Japanese ryokan sipping hot tea" }
+  ],
+  lighting: [
+    { id: "tlt1", th: "แสงเช้าสีชมพูซากุระฤดูใบไม้ผลิ", en: "soft crisp spring morning sunlight bathed in delicate cherry blossom hues" },
+    { id: "tlt2", th: "แสงหิมะขาวโพลนสะท้อนนุ่มนวล", en: "bright soft diffused snowy winter daylight making skin look radiant" },
+    { id: "tlt3", th: "แสงเย็นโกลเด้นอาวร์หน้าภูเขาไฟฟูจิ", en: "breathtaking golden sunset glow illuminating Mount Fuji in the background" },
+    { id: "tlt4", th: "แสงไฟนีออนยามค่ำคืนย่านชิบูย่า/โซล/เซี่ยงไฮ้", en: "vibrant colorful city neon lights and twilight reflections" },
+    { id: "tlt5", th: "แสงโคมไฟแดงอบอุ่นยามค่ำเมืองโบราณ", en: "warm glowing red traditional lanterns casting romantic evening ambiance" }
+  ],
+  presets: [
+    { name: "🇯🇵 กิโมโนชมภูเขาไฟฟูจิ", mode: "image", frame: "medium", outfit: "to1", location: "tl1", emotion: "te1", pose: "tp1", lighting: "tlt1" },
+    { name: "❄️ หิมะตกที่ชิราคาวาโกะ", mode: "image", frame: "medium", outfit: "to5", location: "tl5", emotion: "te3", pose: "tp3", lighting: "tlt2" },
+    { name: "🇰🇷 ชุดฮันบกพระราชวังโซล", mode: "image", frame: "full", outfit: "to6", location: "tl8", emotion: "te2", pose: "tp4", lighting: "tlt1" },
+    { name: "🇨🇳 ฮั่นฝูเมืองโบราณจีน", mode: "image", frame: "medium", outfit: "to9", location: "tl12", emotion: "te5", pose: "tp1", lighting: "tlt5" },
+    { name: "🎬 Flow เดินเล่นเกียวโตญี่ปุ่น", mode: "video", frame: "closeup", outfit: "to2", location: "tl2", emotion: "te1", pose: "tp6", lighting: "tlt3" }
+  ]
 };

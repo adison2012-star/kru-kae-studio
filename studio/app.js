@@ -5,6 +5,7 @@ const state = {
   sexyMode: false,
   ultraSexyMode: false,
   rawMode: false,
+  travelMode: false,
   lipSyncReady: false,
   ultraReal: true,
   frame: "medium",
@@ -56,6 +57,7 @@ const btnRandom = document.getElementById("btn-random");
 const btnSexyMode = document.getElementById("btn-sexy-mode");
 const btnUltraSexyMode = document.getElementById("btn-ultra-sexy-mode");
 const btnRawMode = document.getElementById("btn-raw-mode");
+const btnTravelMode = document.getElementById("btn-travel-mode");
 const btnRealismMode = document.getElementById("btn-realism-mode");
 const modeImageBtn = document.getElementById("mode-image");
 const modeVideoBtn = document.getElementById("mode-video");
@@ -105,6 +107,9 @@ function createSakuraPetals() {
 
 // Helper to get items for current mode & character
 function getCategoryItems(cat) {
+  if (state.travelMode && TRAVEL_DATA[cat]) {
+    return TRAVEL_DATA[cat];
+  }
   if (state.rawMode && RAW_LIFE_DATA[cat]) {
     return RAW_LIFE_DATA[cat];
   }
@@ -135,7 +140,7 @@ function syncCharacterDataAndTabs() {
   state.selections.poses = poses[0].id;
   state.selections.lighting = lighting[0].id;
 
-  const suffix = state.rawMode ? " หน้าสด" : (state.ultraSexyMode ? " Ultra" : (state.sexyMode ? " Sexy" : (state.activeChar === "mali" ? " มะลิ" : "")));
+  const suffix = state.travelMode ? " เที่ยว" : (state.rawMode ? " หน้าสด" : (state.ultraSexyMode ? " Ultra" : (state.sexyMode ? " Sexy" : (state.activeChar === "mali" ? " มะลิ" : ""))));
   document.querySelector('[data-cat="outfits"]').textContent = `👗 เสื้อผ้า${suffix} (${outfits.length})`;
   document.querySelector('[data-cat="locations"]').textContent = `📍 สถานที่${suffix} (${locations.length})`;
   document.querySelector('[data-cat="emotions"]').textContent = `😊 อารมณ์${suffix} (${emotions.length})`;
@@ -147,7 +152,9 @@ function syncCharacterDataAndTabs() {
 function renderPresets() {
   presetsContainer.innerHTML = "";
   let activePresets = QUICK_PRESETS;
-  if (state.rawMode) {
+  if (state.travelMode) {
+    activePresets = TRAVEL_DATA.presets;
+  } else if (state.rawMode) {
     activePresets = RAW_LIFE_DATA.presets;
   } else if (state.ultraSexyMode) {
     activePresets = ULTRA_SEXY_DATA.presets;
@@ -327,6 +334,14 @@ function buildPrompt() {
     } else {
       finalPrompt = `${charDNA.videoPrefix} ${frameObj.en}. ${vibeMod}She is ${outfit}, ${pose}, ${emotion}. Background ${location}, ${lighting}. ${custom ? custom + ". " : ""}${charDNA.videoSuffix}`;
     }
+  }
+
+  if (state.travelMode) {
+    finalPrompt = finalPrompt
+      .replace(/strictly authentic rural Isan Thailand[^,.]*[,.]?/gi, "")
+      .replace(/zero foreign or Western architecture[,.]?/gi, "")
+      .replace(/zero foreign scenery[,.]?/gi, "")
+      .replace(/strictly authentic Thai Isan scenery[,.]?/gi, "");
   }
 
   if (state.mode === "video" && state.lipSyncReady) {
@@ -573,6 +588,11 @@ function resetSpecialModes(except) {
     btnRawMode.classList.remove("active");
     btnRawMode.textContent = "🍃 RAW / หน้าสด: OFF";
   }
+  if (except !== "travel" && state.travelMode) {
+    state.travelMode = false;
+    btnTravelMode.classList.remove("active");
+    btnTravelMode.textContent = "✈️ เที่ยว JP/KR/CN: OFF";
+  }
 }
 
 // Toggle Sexy Mode (Black Sakura)
@@ -640,7 +660,26 @@ function toggleRawMode() {
   buildPrompt();
 }
 
-// Toast Notification
+// Toggle Travel Mode (Japan #1, Korea, China)
+function toggleTravelMode() {
+  state.travelMode = !state.travelMode;
+  if (state.travelMode) resetSpecialModes("travel");
+  btnTravelMode.classList.toggle("active", state.travelMode);
+
+  if (state.travelMode) {
+    btnTravelMode.textContent = "✈️ เที่ยว JP/KR/CN: ON";
+    showToast("✈️ เปิดโหมดเที่ยวญี่ปุ่น / เกาหลี / จีน แล้ว!");
+  } else {
+    btnTravelMode.textContent = "✈️ เที่ยว JP/KR/CN: OFF";
+    showToast("🌸 กลับสู่โหมดชีวิตประจำวันเมืองเลยแล้ว");
+  }
+
+  syncCharacterDataAndTabs();
+  renderPresets();
+  renderItems();
+  updateSelectedSummary();
+  buildPrompt();
+}
 let toastTimer;
 function showToast(msg) {
   toast.textContent = msg;
@@ -739,6 +778,7 @@ function attachEvents() {
   btnSexyMode.onclick = toggleSexyMode;
   btnUltraSexyMode.onclick = toggleUltraSexyMode;
   btnRawMode.onclick = toggleRawMode;
+  btnTravelMode.onclick = toggleTravelMode;
   btnLipSyncReady.onclick = () => {
     state.lipSyncReady = !state.lipSyncReady;
     btnLipSyncReady.classList.toggle("active", state.lipSyncReady);
