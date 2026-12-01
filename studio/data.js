@@ -175,7 +175,17 @@ const CATEGORIES = {
       { id: "l49", th: "โต๊ะทำงานไม้ในบ้านพักครู", en: "sitting at a tidy wooden study desk inside a cozy teacher residence" },
       { id: "l50", fav: true, th: "ในรถ Honda HR-V RS สีขาว (เบาะดำด้ายแดง พวงมาลัยขวา)", en: "sitting inside the right-hand drive driver seat of her white Honda HR-V RS SUV (black leather seats with red stitching, digital screen) driving between Chiang Khan and Mueang Loei" },
       { id: "l51", fav: true, th: "ข้างรถ Honda HR-V RS สีขาว (เบลอป้ายทะเบียน)", en: "standing beside her sleek white Honda HR-V RS SUV (sporty black front grille, license plate blurred out for privacy) parked cleanly in front of her family's large Thai teak house in Loei" },
-      { id: "l52", fav: true, th: "อำเภอเชียงคาน จ.เลย (โรงเรียน/ริมโขงเชียงคาน)", en: "in scenic Chiang Khan district, Loei province along the peaceful Mekong riverside and charming wooden shophouses" }
+      { id: "l52", fav: true, th: "อำเภอเชียงคาน จ.เลย (โรงเรียน/ริมโขงเชียงคาน)", en: "in scenic Chiang Khan district, Loei province along the peaceful Mekong riverside and charming wooden shophouses" },
+      { id: "l53", fav: true, th: "ขับรถ Honda HR-V RS สีขาว บนถนนเลียบโขงเชียงคาน", en: "driving inside her white Honda HR-V RS (right-hand drive steering wheel, black leather seats with red stitching) along the scenic Mekong riverside road in Chiang Khan, Loei" },
+      { id: "l54", fav: true, th: "จอดรถ Honda HR-V RS สีขาว หน้าโรงเรียนเชียงคาน (เบลอป้าย)", en: "beside her parked white Honda HR-V RS SUV (license plate blurred out for privacy) in front of her rural kindergarten school in Chiang Khan, Loei" },
+      { id: "l55", fav: true, th: "เปิดท้ายรถ Honda HR-V RS หยิบของไปแจกเด็ก/ทำบุญ (เบลอป้าย)", en: "at the open rear trunk of her white Honda HR-V RS SUV (license plate blurred out for privacy) loaded with snack bags and charity supplies in Loei" },
+      { id: "l56", fav: true, th: "ล้างรถ/เช็ดรถ Honda HR-V สีขาว หน้าบ้านทรงไทย จ.เลย (เบลอป้าย)", en: "on the clean driveway of her parents' grand Thai teak house in Mueang Loei beside her gleaming white Honda HR-V RS (license plate blurred out for privacy)" },
+      { id: "l57", fav: true, th: "แวะจอดรถ HR-V สีขาว ซื้อกาแฟ/ส้มตำข้างทาง (เบลอป้าย)", en: "standing next to her white Honda HR-V RS (license plate blurred out for privacy) parked by a cute local roadside coffee stand in Loei province" },
+      { id: "l58", fav: true, th: "นั่งเบาะข้างคนขับ Honda HR-V RS (เบาะดำด้ายแดง)", en: "sitting comfortably in the front passenger seat of her white Honda HR-V RS (black leather seat with red stitching) with sunlit Loei hills outside the window" },
+      { id: "l59", fav: true, th: "ขับรถ HR-V ขึ้นเขาวิวหมอก จ.เลย-เพชรบูรณ์ วันหยุด", en: "inside her white Honda HR-V RS driving through misty green mountain curves between Loei and Phetchabun" },
+      { id: "l60", fav: true, th: "จุดจอดรถชมวิวแก่งคุดคู้ เชียงคาน คู่ HR-V สีขาว (เบลอป้าย)", en: "at Kaeng Khut Khu scenic riverside overlook in Chiang Khan with her white Honda HR-V RS (license plate blurred out for privacy) nearby" },
+      { id: "l61", fav: true, th: "ลานจอดรถหน้าห้าง/ตลาดในตัวเมือง จ.เลย คู่ HR-V (เบลอป้าย)", en: "in a clean outdoor parking lot in Mueang Loei town beside her white Honda HR-V RS (license plate blurred out for privacy)" },
+      { id: "l62", fav: true, th: "หน้าป้ายโรงเรียนอนุบาล/ประถมเล็กๆ ใน อ.เชียงคาน", en: "standing warmly by the wooden entrance sign of a small rural elementary and kindergarten school in Chiang Khan, Loei" }
     ]
   },
   emotions: {
@@ -285,7 +295,27 @@ const CATEGORIES = {
       { id: "p47", th: "จับพวงมาลัยรถยนต์เตรียมขับ", en: "holding the steering wheel inside a car looking back over at the passenger camera" },
       { id: "p48", th: "ทำท่าจุ๊ๆ (Shh) เอาวางนิ้วแตะริมฝีปาก", en: "playfully placing one index finger lightly against her lips in a cute Shh gesture" },
       { id: "p49", th: "ถือป้ายหรือชี้ไปด้านข้าง (สำหรับใส่ข้อความคลิป)", en: "pointing cheerfully to the side space as if highlighting text on screen" },
-      { id: "p50", th: "นอนหนุนหมอนส่งยิ้มหวานก่อนนอน", en: "lying comfortably resting her cheek on a soft pillow before sleep" }
+      { id: "p50", th: "นอนหนุนหมอนส่งยิ้มหวานก่อนนอน", en: "lying comfortably resting her cheek on a soft pillow before sleep" },
+      { id: "p51", fav: true, th: "จับพวงมาลัย HR-V มือเดียว อีกมือเท้าคางยิ้มหวาน", en: "holding the Honda steering wheel with one hand while resting her chin lightly on the other palm smiling warmly at the camera" },
+      { id: "p52", fav: true, th: "เปิดประตูรถ HR-V ก้าวลงมาพร้อมรอยยิ้มสดใส", en: "opening the driver door of her white Honda HR-V RS and stepping out gracefully with a bright smile" },
+      { id: "p53", fav: true, th: "นั่งท้าวแขนขอบหน้าต่างรถ HR-V หันมายิ้มให้กล้อง", en: "leaning one elbow casually on the open car window frame smiling sweetly toward the camera" },
+      { id: "p54", fav: true, th: "ยืนพิงข้างรถ HR-V ไขว้ขาเก๋ๆ ถือแก้วชาเย็น", en: "leaning stylishly against the side of her white Honda HR-V with ankles crossed while holding a cup of Thai iced tea" },
+      { id: "p55", fav: true, th: "เอียงคอจิ้มแก้มน่ารัก (Cute Cheek Poke)", en: "tilting her head playfully and poking one cheek lightly with her index finger with a bright smile" },
+      { id: "p56", fav: true, th: "ทำมือรูปหัวใจสองข้างตรงแก้ม (Double Cheek Heart)", en: "forming cute half-hearts with both hands pressed gently against her cheeks smiling sweetly" },
+      { id: "p57", fav: true, th: "ยื่นมือเปิดกล่องขนมแจกเด็กๆ อย่างเอ็นดู", en: "kneeling gently holding out an open box of snacks to share happily with smiling Thai kindergarten children" },
+      { id: "p58", fav: true, th: "อุ้มลูกแมว/ลูกหมาตัวน้อยแนบอกยิ้มตาหยี", en: "cradling a cute little puppy or kitten affectionately in her arms with a joyful eye-smile" },
+      { id: "p59", fav: true, th: "ถือถุงยังชีพ/ของใช้ไปบริจาคให้ชาวบ้านอย่างอ่อนโยน", en: "politely handing over a bag of food and daily essentials to an elderly local villager with a warm respectful smile" },
+      { id: "p60", fav: true, th: "เอามือไพล่หลังโน้มตัวมาหน้ากล้องยิ้มขี้เล่น", en: "clasping her hands behind her back and leaning slightly forward toward the lens with a cute playful grin" },
+      { id: "p61", fav: true, th: "ยกมือทำท่า 'โอเค' ข้างตาแบบขี้เล่น", en: "making a cute playful OK sign near one eye while winking cheerfully" },
+      { id: "p62", fav: true, th: "จับชายกระโปรงผ้าไทย/ชุดครูหมุนตัวเบาๆ", en: "lightly holding the sides of her Thai silk skirt with a graceful happy mini-twirl" },
+      { id: "p63", fav: true, th: "นั่งแกว่งขาบนชิงช้าสนามเด็กเล่นโรงเรียน", en: "sitting cheerfully on a colorful kindergarten playground swing gently kicking her feet" },
+      { id: "p64", fav: true, th: "ถือช่อดอกไม้เล็กๆ ยิ้มเขินหน้าแดงเบาๆ", en: "holding a small fresh bouquet of flowers near her shoulder with a shy, sweet smile" },
+      { id: "p65", fav: true, th: "กอดอกเอียงคอทำหน้าสงสัยน่ารักๆ", en: "crossing her arms lightly while tilting her head in a cute curious expression" },
+      { id: "p66", fav: true, th: "ถือพวงมาลัยดอกมะลิเตรียมไหว้พระ/ทำบุญ", en: "holding a delicate fresh white jasmine flower garland respectfully with both hands" },
+      { id: "p67", fav: true, th: "นั่งขันหมากเบ็ง/พับดอกบัวเตรียมไปวัด", en: "sitting gracefully on a woven reed mat folding fresh pink lotus petals for temple merit-making" },
+      { id: "p68", fav: true, th: "ถือกล่องข้าวและกระติกน้ำน่ารักๆ เตรียมไปสอน", en: "carrying a cute lunch bag and handbag cheerfully as she heads out for school" },
+      { id: "p69", fav: true, th: "ยกมือโบกทักทายจากในรถ HR-V ก่อนออกเดินทาง", en: "waving cheerfully through the open driver window of her white Honda HR-V before driving off" },
+      { id: "p70", fav: true, th: "ส่งมินิฮาร์ทสองมือพร้อมรอยยิ้มละลายใจ", en: "making cute finger mini-hearts with both hands while beaming happily at the viewer" }
     ]
   },
   lighting: {
