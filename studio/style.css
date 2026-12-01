@@ -988,3 +988,25 @@ body.ultra-sexy-mode .mc-window {
   text-shadow: 1px 1px 0px #000000;
   box-shadow: 0 0 16px rgba(59, 130, 246, 0.85), 3px 3px 0px #000000;
 }
+
+
+/* Portrait Bokeh (หน้าชัดหลังเบลอ) Button */
+.mc-btn-bokeh {
+  background: #1c102b;
+  border-color: #d8b4fe;
+  color: #e9d5ff;
+  box-shadow: 3px 3px 0px #000000;
+}
+
+.mc-btn-bokeh:hover {
+  background: #2e1847;
+  box-shadow: 0 0 12px rgba(216, 180, 254, 0.5), 3px 3px 0px #000000;
+}
+
+.mc-btn-bokeh.active {
+  background: #a855f7;
+  border-color: var(--white);
+  color: var(--white);
+  text-shadow: 1px 1px 0px #000000;
+  box-shadow: 0 0 16px rgba(168, 85, 247, 0.85), 3px 3px 0px #000000;
+}

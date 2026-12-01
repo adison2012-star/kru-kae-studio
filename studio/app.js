@@ -6,6 +6,7 @@ const state = {
   ultraSexyMode: false,
   rawMode: false,
   travelMode: false,
+  bokehMode: false,
   lipSyncReady: false,
   ultraReal: true,
   frame: "medium",
@@ -58,6 +59,7 @@ const btnSexyMode = document.getElementById("btn-sexy-mode");
 const btnUltraSexyMode = document.getElementById("btn-ultra-sexy-mode");
 const btnRawMode = document.getElementById("btn-raw-mode");
 const btnTravelMode = document.getElementById("btn-travel-mode");
+const btnBokehMode = document.getElementById("btn-bokeh-mode");
 const btnRealismMode = document.getElementById("btn-realism-mode");
 const modeImageBtn = document.getElementById("mode-image");
 const modeVideoBtn = document.getElementById("mode-video");
@@ -342,6 +344,11 @@ function buildPrompt() {
       .replace(/zero foreign or Western architecture[,.]?/gi, "")
       .replace(/zero foreign scenery[,.]?/gi, "")
       .replace(/strictly authentic Thai Isan scenery[,.]?/gi, "");
+  }
+
+  if (state.bokehMode) {
+    finalPrompt = finalPrompt.replace(/zero bokeh[,.]?/gi, "");
+    finalPrompt += " iPhone Portrait Mode / 85mm f/1.4 shallow depth of field, tack-sharp focus on her face and outfit, creamy softly blurred background bokeh.";
   }
 
   if (state.mode === "video" && state.lipSyncReady) {
@@ -779,6 +786,13 @@ function attachEvents() {
   btnUltraSexyMode.onclick = toggleUltraSexyMode;
   btnRawMode.onclick = toggleRawMode;
   btnTravelMode.onclick = toggleTravelMode;
+  btnBokehMode.onclick = () => {
+    state.bokehMode = !state.bokehMode;
+    btnBokehMode.classList.toggle("active", state.bokehMode);
+    btnBokehMode.textContent = state.bokehMode ? "📷 หน้าชัดหลังเบลอ: ON" : "📷 หน้าชัดหลังเบลอ: OFF";
+    buildPrompt();
+    showToast(state.bokehMode ? "📷 เปิดโหมดหน้าชัดหลังเบลอละลาย (f/1.4 Bokeh) แล้ว!" : "📷 ปิดโหมดหน้าชัดหลังเบลอแล้ว");
+  };
   btnLipSyncReady.onclick = () => {
     state.lipSyncReady = !state.lipSyncReady;
     btnLipSyncReady.classList.toggle("active", state.lipSyncReady);
