@@ -347,8 +347,10 @@ function buildPrompt() {
   }
 
   if (state.bokehMode) {
-    finalPrompt = finalPrompt.replace(/zero bokeh[,.]?/gi, "");
-    finalPrompt += " iPhone Portrait Mode / 85mm f/1.4 shallow depth of field, tack-sharp focus on her face and outfit, creamy softly blurred background bokeh.";
+    finalPrompt = finalPrompt
+      .replace(/zero bokeh[,.]?/gi, "")
+      .replace(/shot on iPhone 15 Pro[^,.]*[,.]?/gi, "shot on 85mm f/1.2 telephoto portrait lens,");
+    finalPrompt = `Extreme shallow depth of field portrait shot on 85mm f/1.2 lens, subject in razor-sharp focus while the entire background is heavily blurred into creamy soft bokeh. ${finalPrompt} Heavy creamy out-of-focus background blur.`;
   }
 
   if (state.mode === "video" && state.lipSyncReady) {
