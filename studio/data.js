@@ -185,7 +185,17 @@ const CATEGORIES = {
       { id: "l59", fav: true, th: "ขับรถ HR-V ขึ้นเขาวิวหมอก จ.เลย-เพชรบูรณ์ วันหยุด", en: "inside her white Honda HR-V RS driving through misty green mountain curves between Loei and Phetchabun" },
       { id: "l60", fav: true, th: "จุดจอดรถชมวิวแก่งคุดคู้ เชียงคาน คู่ HR-V สีขาว (เบลอป้าย)", en: "at Kaeng Khut Khu scenic riverside overlook in Chiang Khan with her white Honda HR-V RS (license plate blurred out for privacy) nearby" },
       { id: "l61", fav: true, th: "ลานจอดรถหน้าห้าง/ตลาดในตัวเมือง จ.เลย คู่ HR-V (เบลอป้าย)", en: "in a clean outdoor parking lot in Mueang Loei town beside her white Honda HR-V RS (license plate blurred out for privacy)" },
-      { id: "l62", fav: true, th: "หน้าป้ายโรงเรียนอนุบาล/ประถมเล็กๆ ใน อ.เชียงคาน", en: "standing warmly by the wooden entrance sign of a small rural elementary and kindergarten school in Chiang Khan, Loei" }
+      { id: "l62", fav: true, th: "หน้าป้ายโรงเรียนอนุบาล/ประถมเล็กๆ ใน อ.เชียงคาน", en: "standing warmly by the wooden entrance sign of a small rural elementary and kindergarten school in Chiang Khan, Loei" },
+      { id: "l63", fav: true, th: "คาเฟ่เรือนกระจกสวนเฟิร์นสไตล์รสนิยมดีในเมืองเลย", en: "inside a tasteful sunlit glasshouse garden cafe surrounded by lush indoor ferns and natural wood tables in Mueang Loei" },
+      { id: "l64", fav: true, th: "คาเฟ่มินิมอลโทนอุ่นริมแม่น้ำโขงเชียงคาน", en: "at a chic warm-toned minimalist riverside cafe overlooking the peaceful Mekong River in Chiang Khan, Loei" },
+      { id: "l65", fav: true, th: "ร้านกาแฟดริปไม้สักโบราณบรรยากาศคลาสสิก", en: "inside an artisanal specialty drip-coffee shop set in a beautifully restored Thai teak shophouse" },
+      { id: "l66", fav: true, th: "ร้านอาหารไทยฟิวชั่นตกแต่งสวยหรูอบอุ่นในเมือง", en: "at a tasteful upscale Thai fusion restaurant with warm amber lighting, ceramic tableware, and cozy indoor plants" },
+      { id: "l67", fav: true, th: "คาเฟ่เบเกอรี่โฮมเมดมีตู้เค้กและกลิ่นกาแฟหอม", en: "sitting by a sunlit window table inside a charming boutique homemade bakery and coffee bar" },
+      { id: "l68", fav: true, th: "บิสโทรร้านอาหารอิตาเลียน-ไทยบรรยากาศดีนั่งชิล", en: "at a relaxed chic bistro restaurant with soft warm pendant lights, pasta and iced drinks on the table" },
+      { id: "l69", fav: true, th: "คาเฟ่มัทฉะบาร์ตกแต่งไม้ไผ่และหินธรรมชาติ", en: "at a serene tasteful specialty matcha tea bar with warm timber counters and clean minimalist aesthetics" },
+      { id: "l70", fav: true, th: "ระเบียงคาเฟ่วิวภูเขาหมอกใน จ.เลย-เพชรบูรณ์", en: "sitting on a stylish wooden terrace cafe overlooking misty green hills in Loei / Phetchabun" },
+      { id: "l71", fav: true, th: "โซนโซฟานุ่มมุมสงบในคาเฟ่หนังสือสุดชิค", en: "lounging comfortably on a plush cream sofa in a quiet, tasteful book-lover cafe corner" },
+      { id: "l72", fav: true, th: "ร้านอาหารริมน้ำบรรยากาศเย็นสบายยามพลบค่ำ", en: "at a tasteful open-air riverside dining deck with warm string lights at twilight in Thailand" }
     ]
   },
   emotions: {
@@ -315,7 +325,22 @@ const CATEGORIES = {
       { id: "p67", fav: true, th: "นั่งขันหมากเบ็ง/พับดอกบัวเตรียมไปวัด", en: "sitting gracefully on a woven reed mat folding fresh pink lotus petals for temple merit-making" },
       { id: "p68", fav: true, th: "ถือกล่องข้าวและกระติกน้ำน่ารักๆ เตรียมไปสอน", en: "carrying a cute lunch bag and handbag cheerfully as she heads out for school" },
       { id: "p69", fav: true, th: "ยกมือโบกทักทายจากในรถ HR-V ก่อนออกเดินทาง", en: "waving cheerfully through the open driver window of her white Honda HR-V before driving off" },
-      { id: "p70", fav: true, th: "ส่งมินิฮาร์ทสองมือพร้อมรอยยิ้มละลายใจ", en: "making cute finger mini-hearts with both hands while beaming happily at the viewer" }
+      { id: "p70", fav: true, th: "ส่งมินิฮาร์ทสองมือพร้อมรอยยิ้มละลายใจ", en: "making cute finger mini-hearts with both hands while beaming happily at the viewer" },
+      { id: "p71", fav: true, th: "ถือแก้วกาแฟบังหน้าครึ่งหนึ่งแล้วยิ้มตาหยี (ฮิตสุดๆ)", en: "holding an iced coffee cup playfully in front of her lower face peeking over the rim with a sweet eye-smile" },
+      { id: "p72", fav: true, th: "เอามือทัดผมข้างหูมองเหม่อออกไปนอกหน้าต่าง (Candid เผลอๆ)", en: "tucking hair softly behind her ear while gazing candidly out the cafe window with a gentle dreamy smile" },
+      { id: "p73", fav: true, th: "ท้าวคางสองมือบนโต๊ะคาเฟ่มองกล้องอ้อนๆ (Flower Pose)", en: "cupping her chin gently in both hands resting elbows on the cafe table smiling sweetly at the camera" },
+      { id: "p74", fav: true, th: "ยกมือหนึ่งบังแดดเบาๆ เหนือคิ้วแล้วยิ้มสดใส", en: "raising one hand lightly above her brow to shield soft sunlight while smiling radiantly" },
+      { id: "p75", fav: true, th: "ชูแก้วกาแฟ/เครื่องดื่มยื่นมาชนกับกล้อง (POV Cheers)", en: "extending her iced drink cup cheerfully toward the camera in a cute POV cheers gesture" },
+      { id: "p76", fav: true, th: "ถือครัวซองต์/ขนมเค้กชิ้นโปรดขึ้นมาถ่ายรูปคู่แก้ม", en: "holding a flaky golden croissant or cute cake slice near her cheek with delighted eyes" },
+      { id: "p77", fav: true, th: "ทำมือรูปหัวใจประกบแก้มข้างเดียวเอียงคอ (One-Hand Cheek Heart)", en: "pressing one half-heart hand gesture gently against her cheek with a cute tilted head" },
+      { id: "p78", fav: true, th: "ชูสองนิ้วแนบข้างแก้มแบบไอดอลเกาหลี (Cute V-Sign)", en: "holding a cute relaxed two-finger V-sign gently beside her cheek with a bright smile" },
+      { id: "p79", fav: true, th: "นั่งไขว่ห้างเอียงตัว 45 องศาบนเก้าอี้คาเฟ่มือวางบนตัก", en: "sitting gracefully at a 45-degree angle with legs crossed on a cafe chair, hands resting lightly on her lap" },
+      { id: "p80", fav: true, th: "ยืนหันข้างก้มหน้ามองแก้วน้ำในมือแบบเผลอๆ มีเสน่ห์", en: "standing in a soft side profile looking down gently at the drink in her hands with a serene smile" },
+      { id: "p81", fav: true, th: "ทำมือเป็นกรอบสี่เหลี่ยมรอบหน้า (Face Frame Pose)", en: "framing her smiling face playfully with her thumbs and index fingers in a cute square frame pose" },
+      { id: "p82", fav: true, th: "นั่งกอดหมอนอิงใบโปรดบนโซฟาคาเฟ่มุมชิล", en: "hugging a soft textured throw pillow cozily on a cafe sofa looking warmly at the lens" },
+      { id: "p83", fav: true, th: "จับปลายผมยาวลอนคลายเล่นเบาๆ ขณะคุยกับเพื่อน", en: "twirling a loose wavy strand of hair gently near her shoulder mid-conversation with a soft laugh" },
+      { id: "p84", fav: true, th: "ใช้ส้อมจิ้มเค้กคำเล็กๆ แล้วยิ้มฟินสุดๆ", en: "lifting a tiny forkful of cake playfully with a delighted happy expression" },
+      { id: "p85", fav: true, th: "เอียงหัวซบไหล่ตัวเองเบาๆ มองกล้องด้วยแววตาหวานซึ้ง", en: "tilting her head softly toward one shoulder gazing warmly into the camera with sweet charm" }
     ]
   },
   lighting: {
