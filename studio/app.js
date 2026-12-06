@@ -10,6 +10,7 @@ const state = {
   lipSyncReady: false,
   ultraReal: true,
   frame: "medium",
+  makeup: "mk_natural",
   selections: {
     outfits: "o1",
     locations: "l1",
@@ -49,6 +50,8 @@ const ugcPreviewWrap = document.getElementById("ugc-preview-wrap");
 const ugcPreviewImg = document.getElementById("ugc-preview-img");
 const ugcSavedPath = document.getElementById("ugc-saved-path");
 const framingGrid = document.getElementById("framing-grid");
+const makeupGrid = document.getElementById("makeup-grid");
+const makeupControlGroup = document.getElementById("makeup-control-group");
 const selectedSlotsEl = document.getElementById("selected-slots");
 const promptOutput = document.getElementById("prompt-output");
 const charCount = document.getElementById("char-count");
@@ -82,6 +85,7 @@ function init() {
   createSakuraPetals();
   renderPresets();
   renderFraming();
+  renderMakeupStyles();
   renderItems();
   renderUgcItems();
   renderUgcScripts();
@@ -206,6 +210,29 @@ function renderFraming() {
   });
 }
 
+// Render Makeup Styles & Auto-Match Outfit/Location/Emotion/Pose
+function renderMakeupStyles() {
+  makeupGrid.innerHTML = "";
+  MAKEUP_STYLES.forEach(style => {
+    const btn = document.createElement("button");
+    btn.className = "frame-pill" + (state.makeup === style.id ? " active" : "");
+    btn.textContent = style.th;
+    btn.onclick = () => {
+      state.makeup = style.id;
+      // Auto-sync matching outfit, location, emotion, pose, and lighting when in standard Kru Kae mode
+      if (state.activeChar === "kate" && !state.sexyMode && !state.ultraSexyMode && !state.rawMode && !state.travelMode && style.match) {
+        state.selections = { ...style.match };
+        renderItems();
+        updateSelectedSummary();
+      }
+      renderMakeupStyles();
+      buildPrompt();
+      showToast(`💄 เลือกเมคอัพ + จับคู่ลุค "${style.th}" แล้ว!`);
+    };
+    makeupGrid.appendChild(btn);
+  });
+}
+
 // Render Items for Active Category
 function renderItems() {
   const itemsList = getCategoryItems(state.activeCategory);
@@ -309,6 +336,8 @@ function buildPrompt() {
   const frameObj = FRAMING_OPTIONS.find(f => f.id === state.frame) || FRAMING_OPTIONS[1];
 
   const charDNA = CHARACTERS[state.activeChar] || CHARACTERS.kate;
+  const makeupObj = MAKEUP_STYLES.find(m => m.id === state.makeup) || MAKEUP_STYLES[0];
+  const makeupMod = (!state.rawMode && makeupObj) ? `${makeupObj.en}, ` : "";
   const vibeMod = state.ultraSexyMode
     ? "glamour editorial allure, flattering décolletage accentuating her fuller C/D-cup bust and 35-23-35 hourglass curves tastefully, "
     : (state.sexyMode ? "alluring, confident, seductive yet classy charm, " : "");
@@ -326,15 +355,15 @@ function buildPrompt() {
   } else if (state.ultraReal) {
     const cleanLighting = lighting.replace(/\b(cinematic|dramatic|high-fashion editorial|polished)\b/gi, "natural");
     if (state.mode === "image") {
-      finalPrompt = `Candid ${frameObj.en} of ${charDNA.realBase} ${vibeMod}She is ${outfit}, ${pose}, ${emotion}. Set ${location}, with ${cleanLighting}. ${custom ? custom + ". " : ""}${charDNA.realImageSuffix}`;
+      finalPrompt = `Candid ${frameObj.en} of ${charDNA.realBase} ${makeupMod}${vibeMod}She is ${outfit}, ${pose}, ${emotion}. Set ${location}, with ${cleanLighting}. ${custom ? custom + ". " : ""}${charDNA.realImageSuffix}`;
     } else {
-      finalPrompt = `${charDNA.realVideoPrefix} ${frameObj.en}. ${vibeMod}She is ${outfit}, ${pose}, ${emotion}. Background ${location}, ${cleanLighting}. ${custom ? custom + ". " : ""}${charDNA.realVideoSuffix}`;
+      finalPrompt = `${charDNA.realVideoPrefix} ${frameObj.en}. ${makeupMod}${vibeMod}She is ${outfit}, ${pose}, ${emotion}. Background ${location}, ${cleanLighting}. ${custom ? custom + ". " : ""}${charDNA.realVideoSuffix}`;
     }
   } else {
     if (state.mode === "image") {
-      finalPrompt = `${frameObj.en} of ${charDNA.base} ${vibeMod}She is ${outfit}, ${pose}, ${emotion}. Set ${location}, illuminated by ${lighting}. ${custom ? custom + ". " : ""}${charDNA.imageSuffix}`;
+      finalPrompt = `${frameObj.en} of ${charDNA.base} ${makeupMod}${vibeMod}She is ${outfit}, ${pose}, ${emotion}. Set ${location}, illuminated by ${lighting}. ${custom ? custom + ". " : ""}${charDNA.imageSuffix}`;
     } else {
-      finalPrompt = `${charDNA.videoPrefix} ${frameObj.en}. ${vibeMod}She is ${outfit}, ${pose}, ${emotion}. Background ${location}, ${lighting}. ${custom ? custom + ". " : ""}${charDNA.videoSuffix}`;
+      finalPrompt = `${charDNA.videoPrefix} ${frameObj.en}. ${makeupMod}${vibeMod}She is ${outfit}, ${pose}, ${emotion}. Background ${location}, ${lighting}. ${custom ? custom + ". " : ""}${charDNA.videoSuffix}`;
     }
   }
 

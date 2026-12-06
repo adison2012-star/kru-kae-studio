@@ -1496,3 +1496,56 @@ const TRAVEL_DATA = {
     { name: "🎬 Flow เดินเล่นเกียวโตญี่ปุ่น", mode: "video", frame: "closeup", outfit: "to2", location: "tl2", emotion: "te1", pose: "tp6", lighting: "tlt3" }
   ]
 };
+
+
+// Coordinated Makeup Styles + Auto-Matched Outfit/Location/Emotion/Pose/Lighting
+const MAKEUP_STYLES = [
+  {
+    id: "mk_natural",
+    th: "👩‍🏫 ครูไทยธรรมชาติ",
+    en: "soft natural everyday Thai makeup, light fresh skin, subtle peach-pink lips, neat natural eyebrows",
+    match: { outfits: "o1", locations: "l1", emotions: "e1", poses: "p1", lighting: "lt1" }
+  },
+  {
+    id: "mk_douyin",
+    th: "✨ พส. จีน / Douyin ฉ่ำวาว",
+    en: "trendy Chinese Douyin glossy makeup look, luminous dewy glass skin, sparkling glitter inner-corner aegyo-sal eyes, delicate manga-style wispy lashes, soft rose blush under eyes and nose tip, juicy glossy coral-red lips",
+    match: { outfits: "o8", locations: "l63", emotions: "e3", poses: "p77", lighting: "lt14" }
+  },
+  {
+    id: "mk_genz",
+    th: "🎀 Gen Z / Clean Girl",
+    en: "fresh Gen-Z clean girl aesthetic makeup, glowing healthy hydrated skin, softly brushed feathery natural brows, sheer rosy cheek tint, glossy sheer lip oil",
+    match: { outfits: "o27", locations: "l64", emotions: "e5", poses: "p78", lighting: "lt3" }
+  },
+  {
+    id: "mk_korean",
+    th: "🍑 เกาหลีละมุน (Peach)",
+    en: "soft Korean peach-coral makeup look, velvety blurred matte-glow skin, warm peach eyeshadow, soft gradient bitten coral lips, gentle straight brows",
+    match: { outfits: "o42", locations: "l67", emotions: "e6", poses: "p73", lighting: "lt17" }
+  },
+  {
+    id: "mk_strawberry",
+    th: "🍓 Strawberry แก้มระเรื่อ",
+    en: "cute trendy strawberry makeup look, sun-kissed rosy-pink cream blush swept across cheeks and nose bridge, bright dewy skin, glossy strawberry-pink lips",
+    match: { outfits: "o29", locations: "l33", emotions: "e9", poses: "p55", lighting: "lt1" }
+  },
+  {
+    id: "mk_igari",
+    th: "🌸 ญี่ปุ่นใสๆ (Igari)",
+    en: "sweet Japanese Igari soft-focus makeup, translucent fair skin, soft pink blush placed high under the eyes, natural feathery lashes, sheer petal-pink lip balm",
+    match: { outfits: "o13", locations: "l69", emotions: "e3", poses: "p71", lighting: "lt17" }
+  },
+  {
+    id: "mk_glam",
+    th: "🔥 Old Money / สวยแพง",
+    en: "polished Old Money luxury glam makeup, sculpted soft contour, sleek subtle winged eyeliner, luminous satin skin, rich rosewood-berry satin lips",
+    match: { outfits: "o55", locations: "l66", emotions: "e23", poses: "p79", lighting: "lt5" }
+  },
+  {
+    id: "mk_bare",
+    th: "🍃 หน้าสด 100% (No Makeup)",
+    en: "completely bare-faced with zero makeup, natural pale rosy bare lips, bare natural eyebrows, authentic clean human skin",
+    match: { outfits: "o28", locations: "l46", emotions: "e1", poses: "p72", lighting: "lt4" }
+  }
+];
