@@ -118,7 +118,11 @@ const CATEGORIES = {
       { id: "o60", fav: true, th: "เสื้อแขนกระบอกผ้าฝ้ายย้อมสีธรรมชาติ + ซิ่นทอมือ", en: "wearing a chic earth-tone natural-dyed Thai cotton three-quarter sleeve blouse with an elegant hand-loomed Pha Sinh skirt" },
       { id: "o61", fav: true, th: "ชุดข้าราชการสีกากีแขนยาว (ป้ายชื่อ น.ส.สุพรรณษา สุวรรณเนตร)", en: "wearing a formal, neatly ironed fitted Thai civil servant teacher khaki long-sleeve uniform with collar insignia, shoulder epaulettes, a black rectangular Thai name tag badge on the right chest clearly reading 'นางสาวสุพรรณษา สุวรรณเนตร', and a tailored khaki knee-length skirt" },
       { id: "o62", fav: true, th: "ชุดปกติขาวข้าราชการครู (งานพิธี + ป้ายชื่อ)", en: "wearing a pristine formal Thai civil servant full white uniform (Chut Pokkati Khao) with standing collar, gold Ministry buttons, shoulder rank boards, a black rectangular Thai name tag badge on the right chest clearly reading 'นางสาวสุพรรณษา สุวรรณเนตร', and a matching white knee-length skirt" },
-      { id: "o63", fav: true, th: "ชุดผ้าไทยข้าราชการสีเหลืองวันจันทร์ (ติดเข็ม/ป้ายชื่อ)", en: "wearing a neat official Monday pastel-yellow Thai silk civil servant blouse with a gold emblem pin, black rectangular Thai name tag badge reading 'นางสาวสุพรรณษา สุวรรณเนตร', and a dark woven Thai silk skirt" }
+      { id: "o63", fav: true, th: "ชุดผ้าไทยข้าราชการสีเหลืองวันจันทร์ (ติดเข็ม/ป้ายชื่อ)", en: "wearing a neat official Monday pastel-yellow Thai silk civil servant blouse with a gold emblem pin, black rectangular Thai name tag badge reading 'นางสาวสุพรรณษา สุวรรณเนตร', and a dark woven Thai silk skirt" },
+      { id: "o64", fav: true, th: "🇻🇳 ชุดอ่าวหญ่ายเวียดนามผ้าไหมสีขาวบริสุทธิ์ (Ao Dai)", en: "wearing an authentic, gracefully tailored pure-white silk Vietnamese Ao Dai long tunic dress with high side slits over flowing white silk trousers" },
+      { id: "o65", fav: true, th: "🇨🇳 ชุดกี่เพ้าจีนผ้าไหมลายดอกไม้สุภาพ (Qipao)", en: "wearing a refined knee-length pastel floral Chinese silk Qipao dress with neat Mandarin collar" },
+      { id: "o66", fav: true, th: "🇰🇷 ชุดฮันบกประยุกต์เกาหลีสีชมพู-ฟ้าพาสเทล (Hanbok)", en: "wearing a graceful pastel pink and sky-blue modern Korean Hanbok with delicate embroidery" },
+      { id: "o67", fav: true, th: "🤍 เดรสลูกไม้สีขาวคล้องคอเข้ารูป (แบบในรูปตัวอย่าง)", en: "wearing a figure-hugging white floral lace halter-neck mini bodycon dress over a white lining, accentuating her 35-23-35 hourglass curves and bare shoulders" }
     ]
   },
   locations: {
@@ -463,7 +467,9 @@ const SEXY_DATA = {
     { id: "so47", th: "บิกินี่สีขาวเรียบหรู + หมวกสานปีกกว้าง", en: "wearing a chic minimalist white bikini with a wide-brimmed resort sun hat" },
     { id: "so48", th: "ชุดค็อกเทลคอวีลึกสีทองแชมเปญ", en: "wearing a glamorous champagne-gold plunge-neck cocktail dress" },
     { id: "so49", th: "เสื้อกล้ามรัดรูปสีดำ + กระโปรงผ้าซาตินผ่าข้าง", en: "wearing a sleek black fitted tank top with a flowing black satin slit midi skirt" },
-    { id: "so50", th: "ชุดเดรสเข้ารูปสีดำคลาสสิก (Little Black Dress)", en: "wearing a timeless figure-hugging classic little black dress with pearl earrings" }
+    { id: "so50", th: "ชุดเดรสเข้ารูปสีดำคลาสสิก (Little Black Dress)", en: "wearing a timeless figure-hugging classic little black dress with pearl earrings" },
+    { id: "so51", fav: true, th: "🤍 มินิเดรสลูกไม้สีขาวคล้องคอเข้ารูป (แบบในรูป)", en: "wearing an alluring form-fitting white floral lace halter-neck bodycon mini dress hugging her 35-23-35 hourglass silhouette, bare shoulders, intricate floral lace pattern" },
+    { id: "so52", fav: true, th: "🇻🇳 ชุดอ่าวหญ่ายเวียดนามผ้าไหม/ลูกไม้ขาวเข้ารูป (Ao Dai)", en: "wearing a figure-hugging white silk and lace Vietnamese Ao Dai dress with high side slits over flowing white silk pants, accentuating her fuller bust and narrow 23-inch waist" }
   ],
   locations: [
     { id: "sl1", th: "รูฟท็อปบาร์สุดหรูยามค่ำคืน (Rooftop Bar)", en: "at an upscale luxury rooftop sky bar overlooking glowing city lights at night" },
@@ -1026,7 +1032,11 @@ const ULTRA_SEXY_DATA = {
     { id: "uo22", th: "เดรสผ้าตาข่ายซีทรูซ้อนซับในสั้นสีชมพู", en: "wearing a romantic sheer blush-pink mesh overlay mini dress over a fitted satin slip" },
     { id: "uo23", th: "ชุดจั๊มสูทสั้นคอวีลึกสีดำ (Plunge Romper)", en: "wearing a chic tailored black playsuit romper with a deep plunge neckline and waist belt" },
     { id: "uo24", th: "สปอร์ตบราสายไขว้อกสีขาว + กางเกงโยคะรัดรูป", en: "wearing a stylish white strappy cross-front sports bra and curve-hugging yoga pants" },
-    { id: "uo25", th: "ชุดเดรสป้ายหน้าผูกเอวคอลึก (Wrap Mini Dress)", en: "wearing a flattering silk wrap mini dress in deep plum with a generous V-neckline" }
+    { id: "uo25", th: "ชุดเดรสป้ายหน้าผูกเอวคอลึก (Wrap Mini Dress)", en: "wearing a flattering silk wrap mini dress in deep plum with a generous V-neckline" },
+    { id: "uo26", fav: true, th: "🤍 มินิเดรสลูกไม้สีขาวคล้องคอเข้ารูปโชว์หุ่น (แบบในรูป)", en: "wearing a form-fitting white floral lace halter-neck mini bodycon dress tightly hugging her fuller C/D-cup bust, 23-inch waist, and 35-inch hips with bare shoulders" },
+    { id: "uo27", fav: true, th: "🇻🇳 ชุดอ่าวหญ่ายเวียดนามผ้าไหมขาวเข้ารูปผ่าข้างสูง", en: "wearing an alluring tailored white silk Vietnamese Ao Dai tunic hugging her bust and tiny waist with high side slits over wide white silk pants" },
+    { id: "uo28", fav: true, th: "🇨🇳 ชุดกี่เพ้าจีนลูกไม้สีขาวผ่าข้างสูง (Lace Qipao)", en: "wearing a figure-hugging white floral lace modern Chinese Qipao mini dress with Mandarin collar, keyhole neckline, and high thigh slit" },
+    { id: "uo29", fav: true, th: "🇰🇷 ชุดฮันบกประยุกต์เกาหลีแบบสั้นน่ารักเซ็กซี่ (Mini Hanbok)", en: "wearing a chic modern pastel-pink cropped Korean Hanbok jeogori top paired with a cute flared sheer-layered mini skirt" }
   ],
   poses: [
     { id: "upos1", th: "โน้มตัวไปข้างหน้าเล็กน้อยมองกล้อง (เน้นช่วงอก)", en: "leaning forward slightly towards the camera resting her elbows on a table, naturally accentuating her décolletage and fuller bust" },
@@ -1447,7 +1457,10 @@ const TRAVEL_DATA = {
     { id: "to9", fav: true, th: "🇨🇳 ชุดจีนโบราณฮั่นฝูสีฟ้า-ขาวพริ้วไหว (จีน)", en: "wearing an ethereal flowing sky-blue and white traditional Chinese Hanfu dress with delicate floral motifs" },
     { id: "to10", th: "🇨🇳 ชุดกี่เพ้าร่วมสมัยผ้าไหมสีแดงไวน์/ทอง (จีน)", en: "wearing an elegant modern fitted burgundy silk Chinese Qipao (Cheongsam) dress with subtle gold trim" },
     { id: "to11", th: "✈️ ชุดแอร์พอร์ตลุค (คาร์ดิแกน + กางเกงสบายๆ)", en: "wearing a comfy classy airport travel outfit with a soft beige cardigan, white tee, and wide-leg trousers" },
-    { id: "to12", th: "❄️ เสื้อเฟอร์ขนฟูสีขาวหรูหรา + กางเกงสแล็ค", en: "wearing a glamorous plush white faux-fur winter jacket over a fitted black knit top" }
+    { id: "to12", th: "❄️ เสื้อเฟอร์ขนฟูสีขาวหรูหรา + กางเกงสแล็ค", en: "wearing a glamorous plush white faux-fur winter jacket over a fitted black knit top" },
+    { id: "to13", fav: true, th: "🇻🇳 ชุดอ่าวหญ่ายเวียดนามสีขาวบริสุทธิ์ + หมวกงอบ (Ao Dai)", en: "wearing an authentic pure-white silk Vietnamese Ao Dai long dress with a traditional conical Non La hat" },
+    { id: "to14", fav: true, th: "🇻🇳 ชุดอ่าวหญ่ายเวียดนามสีชมพูกลีบบัว (Ao Dai)", en: "wearing a graceful lotus-pink silk Vietnamese Ao Dai dress with delicate floral embroidery" },
+    { id: "to15", fav: true, th: "🤍 มินิเดรสลูกไม้สีขาวคล้องคอ (สายคาเฟ่/ถ่ายรูป)", en: "wearing a chic form-fitting white floral lace halter-neck mini dress accentuating her hourglass figure" }
   ],
   locations: [
     { id: "tl1", fav: true, th: "🇯🇵 ภูเขาไฟฟูจิ & เจดีย์แดงชูเรโตะ (ญี่ปุ่น)", en: "at Chureito Pagoda overlooking iconic snow-capped Mount Fuji and blooming cherry blossoms in Japan" },
@@ -1461,7 +1474,9 @@ const TRAVEL_DATA = {
     { id: "tl9", th: "🇰🇷 หมู่บ้านบุกชอนฮันอก กรุงโซล (เกาหลี)", en: "walking along picturesque sloped alleys of Bukchon Hanok Village in Seoul, South Korea" },
     { id: "tl10", th: "🇰🇷 ย่านเมียงดง / คาเฟ่ฮงแด โซล (เกาหลี)", en: "at a trendy aesthetic street cafe in Hongdae, Seoul, South Korea" },
     { id: "tl11", fav: true, th: "🇨🇳 ย่านเดอะบันด์ (The Bund) เซี่ยงไฮ้ (จีน)", en: "along The Bund riverside promenade overlooking the illuminated Pudong skyline in Shanghai, China" },
-    { id: "tl12", th: "🇨🇳 เมืองโบราณลี่เจียง / สวนอวี้หยวน (จีน)", en: "inside a scenic historic Chinese ancient town with red lanterns, arched stone bridges, and willow trees" }
+    { id: "tl12", th: "🇨🇳 เมืองโบราณลี่เจียง / สวนอวี้หยวน (จีน)", en: "inside a scenic historic Chinese ancient town with red lanterns, arched stone bridges, and willow trees" },
+    { id: "tl13", fav: true, th: "🇻🇳 เมืองโบราณฮอยอัน โคมไฟสีสันยามเย็น (เวียดนาม)", en: "strolling along the lantern-lit riverside streets of Hoi An Ancient Town in Vietnam at twilight" },
+    { id: "tl14", fav: true, th: "🇻🇳 สะพานมือยักษ์ บานาฮิลล์ / เมืองซาปา (เวียดนาม)", en: "at misty Ba Na Hills or terraced mountain town of Sapa in Vietnam" }
   ],
   emotions: [
     { id: "te1", th: "ตื่นเต้นตาเป็นประกายได้เที่ยวที่โปรด (ญี่ปุ่น!)", en: "beaming with pure travel excitement and sparkling happy eyes" },
