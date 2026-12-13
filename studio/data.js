@@ -134,7 +134,19 @@ const CATEGORIES = {
       { id: "o76", fav: true, th: "🍋 Lemon8 Cottagecore: เดรสสม็อกเอวผ้าฝ้ายครีมสไตล์คุณหนู", en: "wearing a dreamy Lemon8 Cottagecore cream cotton smocked-waist sundress with delicate puff sleeves" },
       { id: "o77", fav: true, th: "🍋 Lemon8 Denim on Denim: ครอปยีนส์ + กางเกงยีนส์ Baggy", en: "wearing a stylish Lemon8 Denim-on-Denim outfit: fitted denim bustier crop top paired with relaxed high-waisted baggy jeans" },
       { id: "o78", fav: true, th: "🍋 Lemon8 Gorpcore: แจ็กเก็ตผ้าร่มขาว-เทา + กระโปรงคาร์โก้", en: "wearing a sporty-chic Lemon8 Gorpcore outfit: cropped white-and-grey nylon windbreaker jacket with a khaki cargo mini skirt and sneakers" },
-      { id: "o79", fav: true, th: "🍋 Lemon8 Coastal: เชิ้ตลินินขาวผูกเอว + กางเกงขาสั้นครีม", en: "wearing a breezy Lemon8 Coastal Daughter outfit: relaxed white linen shirt tied neatly at her waist with high-waisted cream shorts and a woven tote bag" }
+      { id: "o79", fav: true, th: "🍋 Lemon8 Coastal: เชิ้ตลินินขาวผูกเอว + กางเกงขาสั้นครีม", en: "wearing a breezy Lemon8 Coastal Daughter outfit: relaxed white linen shirt tied neatly at her waist with high-waisted cream shorts and a woven tote bag" },
+      { id: "o80", fav: true, th: "☕ คาเฟ่ลุคคุณหนู: เดรสผ้าทวีดกระดุมมุก + กระเป๋าสะพายโซ่", en: "wearing a classy cafe-hopping cream tweed mini dress with gold-and-pearl buttons, tailored to highlight her 35-23-35 hourglass waist, paired with a quilted chain shoulder bag" },
+      { id: "o81", fav: true, th: "☕ คาเฟ่มินิมอล: เกาะอกไหมพรมขาว + กางเกงลินินเอวสูง", en: "wearing a chic Gen-Z minimalist cafe outfit: fitted ribbed white knit bandeau top under an unbuttoned oversized linen shirt with high-waisted cream wide-leg trousers" },
+      { id: "o82", fav: true, th: "☕ คาเฟ่สวีทหรู: เดรสซาตินสายเดี่ยวสีแชมเปญ + คาร์ดิแกนคลุมไหล่", en: "wearing a refined luxury cafe outfit: champagne-silk satin slip midi dress accentuating her curves, with a soft cream cashmere cardigan draped casually over her shoulders" },
+      { id: "o83", fav: true, th: "☕ คาเฟ่เกาหลี: เสื้อปาดไหล่ผ้าชีฟองครีม + กระโปรงเทนนิสพลีทดำ", en: "wearing a trendy Korean-style cafe outfit: romantic cream sheer chiffon off-shoulder blouse tucked into a sleek black pleated mini skirt with delicate pearl earrings" },
+      { id: "o84", fav: true, th: "☕ คาเฟ่ Old Money: เบลเซอร์ทวีดสีชมพูพาสเทล + ยีนส์ขากระบอก", en: "wearing an upscale Gen-Z Old Money cafe look: cropped pastel-pink tweed jacket over a fitted white camisole paired with crisp light-blue straight-leg jeans" },
+      { id: "o85", fav: true, th: "☕ คาเฟ่สายหวาน: มินิเดรสแขนตุ๊กตาผูกโบว์สีฟ้าพาสเทล", en: "wearing a dreamy Gen-Z flower-cafe outfit: pastel baby-blue puff-sleeve linen mini dress with a fitted ruched bust and flattering A-line hem" },
+      { id: "o86", fav: true, th: "☕ คาเฟ่ Dark Chic: เสื้อครอปแขนยาวคอกว้างสีดำ + กระโปรงซาตินน้ำตาล", en: "wearing a sleek Dark-Minimalist cafe outfit: fitted square-neck black long-sleeve crop top paired with a flowy chocolate-brown satin bias-cut midi skirt" },
+      { id: "o87", fav: true, th: "☕ คาเฟ่บาร์ชา: เชิ้ตผ้าซาตินสีงาช้าง + กระโปรงสอบผ่าข้าง", en: "wearing an elegant tea-room cafe outfit: lustrous ivory satin button-down shirt tied slightly at the waist with a tailored taupe slit midi skirt" },
+      { id: "o88", fav: true, th: "☕ คาเฟ่ Rooftop: จั๊มสูทขาสั้นเกาะอกสีครีม + ต่างหูห่วงทอง", en: "wearing a chic Gen-Z rooftop cafe outfit: tailored cream strapless tailored playsuit with a cinched 23-inch waist and delicate gold hoop earrings" },
+      { id: "o89", fav: true, th: "☕ คาเฟ่สายติสท์: เสื้อกั๊กไหมพรมอาร์ไกล์ + เชิ้ตขาว + มินิสเกิร์ต", en: "wearing a trendy art-gallery Gen-Z cafe outfit: cropped cream-and-beige argyle knit vest layered over a crisp white shirt with a pleated mini skirt" },
+      { id: "o90", fav: true, th: "☕ คาเฟ่ริมสระ: เซ็ตลินินขาวครีม ครอปผูกหน้า + กระโปรงผ่าข้าง", en: "wearing a breezy Mediterranean cafe outfit: matching white linen tie-front crop top and high-waisted side-slit linen maxi skirt" },
+      { id: "o91", fav: true, th: "☕ คาเฟ่เบเกอรี่: เดรสสั้นคอเหลี่ยมผ้าลูกไม้ฉลุสีขาว", en: "wearing a charming Parisian bakery cafe outfit: fitted white eyelet-lace (broderie anglaise) square-neck mini dress accentuating her 35-23-35 silhouette" }
     ]
   },
   locations: {
@@ -211,7 +223,19 @@ const CATEGORIES = {
       { id: "l69", fav: true, th: "คาเฟ่มัทฉะบาร์ตกแต่งไม้ไผ่และหินธรรมชาติ", en: "at a serene tasteful specialty matcha tea bar with warm timber counters and clean minimalist aesthetics" },
       { id: "l70", fav: true, th: "ระเบียงคาเฟ่วิวภูเขาหมอกใน จ.เลย-เพชรบูรณ์", en: "sitting on a stylish wooden terrace cafe overlooking misty green hills in Loei / Phetchabun" },
       { id: "l71", fav: true, th: "โซนโซฟานุ่มมุมสงบในคาเฟ่หนังสือสุดชิค", en: "lounging comfortably on a plush cream sofa in a quiet, tasteful book-lover cafe corner" },
-      { id: "l72", fav: true, th: "ร้านอาหารริมน้ำบรรยากาศเย็นสบายยามพลบค่ำ", en: "at a tasteful open-air riverside dining deck with warm string lights at twilight in Thailand" }
+      { id: "l72", fav: true, th: "ร้านอาหารริมน้ำบรรยากาศเย็นสบายยามพลบค่ำ", en: "at a tasteful open-air riverside dining deck with warm string lights at twilight in Thailand" },
+      { id: "l73", fav: true, th: "☕ คาเฟ่หรูสไตล์ฝรั่งเศส-ยุโรป (ซุ้มโค้งหินอ่อน)", en: "inside a luxurious Parisian-inspired Thai aesthetic cafe with arched travertine marble walls, ornate gold-rimmed mirrors, velvet booths, and a chic iced latte on a marble bistro table" },
+      { id: "l74", fav: true, th: "☕ คาเฟ่โทนขาวคลีนมินิมอล (มุมแสงแดดบ่าย & เก้าอี้ดีไซน์)", en: "inside a trendy Gen-Z minimalist white sculptural cafe in Thailand with curved plaster walls, designer boucle armchairs, soft afternoon sunlight shadows, and iced matcha" },
+      { id: "l75", fav: true, th: "☕ คาเฟ่สไตล์ Loft อิฐแดง & กระจกสูง (อินดัสเทรียลชิค)", en: "inside a trendy upscale Gen-Z industrial-loft specialty coffee roastery with exposed red brick, floor-to-ceiling black steel windows, warm Edison lights, and pour-over coffee bar" },
+      { id: "l76", fav: true, th: "☕ คาเฟ่สวนดอกไม้ไฮเดรนเยีย & กลาสเฮาส์หรู", en: "inside a dreamy luxury glasshouse flower cafe filled with pastel hydrangea blooms, wrought-iron chairs, crystal sunlight, and artisanal pastries" },
+      { id: "l77", fav: true, th: "☕ คาเฟ่ Mid-Century Modern เฟอร์นิเจอร์ไม้สักวินเทจ", en: "inside a high-taste Gen-Z Mid-Century Modern Thai cafe with walnut wood paneling, vintage vinyl records, warm amber globe lamps, and iced dirty coffee" },
+      { id: "l78", fav: true, th: "☕ คาเฟ่ริมสระน้ำสีฟ้าครามสไตล์เมดิเตอร์เรเนียน", en: "at a trendy luxury Mediterranean-style poolside cafe in Thailand with whitewashed arches, turquoise pool reflections, olive trees, and cushioned daybeds" },
+      { id: "l79", fav: true, th: "☕ คาเฟ่ลักชัวรีโทนดำ-ทอง (Dark Minimalist Specialty)", en: "inside a sleek dark-luxury Gen-Z specialty espresso bar with matte black stone counters, brushed brass accents, moody spotlighting, and signature iced coffee" },
+      { id: "l80", fav: true, th: "☕ คาเฟ่ชั้นดาดฟ้า Rooftop ชมวิวเมืองยามเย็น", en: "at a chic upscale Gen-Z rooftop cafe lounge overlooking the Thai city skyline at golden hour with cozy lounge seating and sparkling drinks" },
+      { id: "l81", fav: true, th: "☕ คาเฟ่สไตล์แกลเลอรีศิลปะ (Art Gallery Cafe) สุดติสท์", en: "inside a contemporary Thai art-gallery cafe with tall white walls, curated modern paintings, sculptural pedestals, and iced matcha latte" },
+      { id: "l82", fav: true, th: "☕ คาเฟ่สไตล์อังกฤษผู้ดี (English Tea Room & สวนกุหลาบ)", en: "at an elegant British-inspired Thai luxury tea room cafe with porcelain tea sets, tiered scones stand, floral garden terrace, and soft morning light" },
+      { id: "l83", fav: true, th: "☕ คาเฟ่ลับย่านทองหล่อ/อารีย์ (มุมกระจกบานใหญ่)", en: "inside a hidden trendy Ari/Thonglor-style Bangkok luxury cafe with a giant floor-to-ceiling aesthetic mirror, warm wood accents, and designer coffee cups" },
+      { id: "l84", fav: true, th: "☕ คาเฟ่เบเกอรี่สไตล์เกาหลี-ปารีเซียง (ครัวซองต์ & เค้กหรู)", en: "inside a popular Gen-Z Korean-Parisian boutique bakery cafe with warm cream tones, glass pastry display full of croissants and berry tarts, and marble tables" }
     ]
   },
   emotions: {
